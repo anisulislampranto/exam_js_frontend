@@ -3,8 +3,8 @@
 ### App Component Structure
 Initially, `App.jsx` was located inside the `components` folder. Since `App` serves as the root container of the application, I moved it to the `/src` directory to align with standard React project architecture. This improves clarity and makes the project easier to understand and scale.
 
-### Component Refactoring (Header)
-Some components were written using implicit return arrow functions. While valid, I refactored them to use block bodies with explicit `return` statements.
+### Component Refactoring
+All components were written using implicit return arrow functions. While valid, I refactored them to use block bodies with explicit `return` statements.
 
 **Reason:**
 - Improves readability for UI-heavy components
